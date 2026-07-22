@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="icon" href="icon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="items">
+                <p>PRANEETH C K</p>
+                <!-- Hamburger icon -->
+                <div class="menu-icon" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></div>
+
+                <!-- Menu links -->
+                <ul class="nav-links">
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achieve" >Achievements</a></li>
+                <li><a href="#contact" >Contact</a></li>
+                </ul>
+            </div>
+        </div>
+                
+
+        <div id="about">
+            <p class="title">About</p>
+            <div class="photo">
+                <img id="photo" src="./image.jpg">
+            </div>
+            
+            <div class="greet">
+                <p>Hello</p>
+                <p>I'm Praneeth C K,</p>
+            </div>
+            <div id="content">
+                    Computer Science and Engineering student with hands-on experience in React.js, JavaScript, Python, HTML, and CSS. Built responsive web applications and collaborated on hackathon projects. Passionate about web development, problem-solving, and learning modern technologies.
+                </div>
+                <div id="resume">
+                    <a href="Resume.pdf" target="_main" download class="download-btn"><i class="fa-regular fa-file"></i> Download CV</a>
+                </div>
+        </div>
+           
+        <section  id="skills">
+
+            <p class="title  tcenter " >Skills</p>
+            <div class="grid-container">
+                <div class="skill-box box-anime" >
+                    <div class="box"></div>
+                    <p>HTML</p>
+                </div>
+                <div class="skill-box box-anime" >
+                    <div class="box"></div>
+                    <p>CSS</p>
+                </div>
+                <div class="skill-box box-anime" >
+                    <div class="box"></div>
+                    <p>JavaScript</p>
+                </div>
+                <div class="skill-box box-anime" >
+                    <div class="box"></div>
+                    <p>Python</p>
+                </div>
+                <div class="skill-box box-anime" >
+                    <div class="box"></div>
+                    <p>MySQL</p>
+                </div>
+                <div class="skill-box box-anime" >
+                    <div class="box"></div>
+                    <p>C++</p>
+                </div>
+                <div class="skill-box box-anime" >
+                    <div class="box"></div>
+                    <p style="padding-left: 12px;">C</p>
+                </div>
+                <div class="skill-box box-anime" >
+                    <div class="box"></div>
+                    <p>Java</p>
+                </div>
+                
+            </div>
+        </section>
+     <a class="to-above"  href="#about"><i class="fa-solid fa-angles-up"></i></a>
+
+        <section id="projects">
+            <p class="title  tcenter" >Projects</p>
+            <div class="pro">
+                <div class="p-box">
+                    <h2>AI Travel Planner</h2>
+                    <div class="picture">
+                        <img src="./projects//AI_Travel/ai.png">
+                    </div>
+                    <div class="description"><span>
+                        <p>An AI-based Travel Planner that takes user prompts and generates a personalized, well-structured travel plan, offering optimized suggestions for destinations, activities, and accommodations based on user preferences.</p></span>
+                    </div>
+                    <a href="https://github.com/praneeth-ck/AI_Travel_Planner"><div class="goto">Github >>></div></a>
+                </div>
+                <div class="p-box">
+                    <h2>Tic Tac Toe</h2>
+                    <div class="picture">
+                        <img src="./projects/tic tac toe/tic1.png">
+                        <img src="./projects/tic tac toe/tic2.png">
+                        <img src="./projects/tic tac toe/tic3.png">
+                        <img src="./projects/tic tac toe/tic4.png">
+                    </div>
+                    <div class="description">
+                        <p>an interactive Tic Tac Toe game using HTML, CSS, and JavaScript. Implemented game logic, event handling, DOM manipulation, state management, winner and draw detection, and responsive UI design to enhance user experience.
+                        </p>
+                    </div>
+                    <a href="https://github.com/praneeth-ck/Tic-Tac-Toe"><div class="goto">Github >>></div></a>
+                </div>  
+                 <div class="p-box">
+                    <h2>News App</h2>
+                    <div class="picture">
+                        <img src="./projects/News/news1.png">
+                    </div>
+
+                    <div class="description">
+                        <p>A responsive news application using React.js that fetches real-time news articles from NewsAPI. Implemented category-based navigation for Business, Entertainment, Health, Science, Sports, and Technology news using reusable React components and API integration.
+                        </p>
+                    </div>
+                    <a href="https://github.com/praneeth-ck/News-app"><div class="goto">Github >>></div></a>
+                </div>  
+            </div>  
+        </section>
+
+
+        <section id="edu">
+            <p class="title  tcenter" >Experiences & Educations</p>
+            <div class="timeline">
+                <div class="timeline-item right">
+                    <div class="content">
+                        <h3>B-Tech in Computer Science & Engineering</h3><br>
+                        <span>SEP 2024 – JUN 2028</span>
+                        <p>A J Institute of Engineering & Technology, Mangalore<br>
+                        • Used Python, C, Java, SQL</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="content">
+                        <h3>Computer Science</h3><br>
+                        <span>JUN 2022 – MAR 2024</span>
+                        <p>SDPT PU College, Mangalore<br>
+                        • Hands-on with C++ & MySQL</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="achieve">
+            <p class="title  tcenter" >Achievements</p>
+            <div class="achievements">
+                <div class="prize">
+                    <img  class="cert" src="./Achievements/st_joseph.jpeg">
+                </div>
+                <div class="prize">
+                    <img class="cert" src="./Achievements/image.png">
+                </div>
+                <div class="prize">
+                    <img  class="cert"  src="./Achievements/srinivas.jpeg">
+                </div>
+            </div>
+        </section>
+                <section  id="software">
+            <p class="title  tcenter" >Softwares where I'm an Expert In,</p>
+            <div class="grid-container">
+                <div class="skill-box  box-anime" >
+                    <div class="box"></div>
+                    <p>VS Code</p>
+                </div>
+                <div class="skill-box  box-anime" >
+                    <div class="box"></div>
+                    <p>Cursor</p>
+                </div>
+                <div class="skill-box  box-anime" >
+                    <div class="box"></div>
+                    <p>Figma</p>
+                </div>
+                <div class="skill-box  box-anime" >
+                    <div class="box"></div>
+                    <p>Github</p>
+                </div>
+            </div>
+        </section>
+
+        
+    </header>
+
+    <footer id="contact">
+        <p class="title  tcenter" >Get in touch</p>
+        <div class="text"><br>I'm actively seeking new opportunities and collaborations. If you have an interesting project or just want to connect, feel free to reach out!</div>
+        <div class="call">
+            <br>
+                <br><h3>Contact</h3><br>
+                <div><a href="https://www.linkedin.com/in/praneeth-c-k/" target="_main">LinkedIn</a></div>
+                <div><a href="mailto:praneethck.tech@gmail.com" target="_main">Gmail</a></div>
+                <div><a href="https://github.com/praneeth-ck" target="_main">Github</a></div>
+                <br>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
